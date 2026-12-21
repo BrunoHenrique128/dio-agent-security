@@ -141,3 +141,33 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
 Bons estudos, e vem com a gente. 🚀
+
+# DIO Agent Security
+
+Especialização do [DIO Agent](https://github.com/digitalinnovationone/dio-agent) em cibersegurança. O agente passou a conduzir uma análise de vulnerabilidades como um profissional: pergunta o contexto antes de agir, avalia impacto, probabilidade e severidade e orienta a correção. Nenhum modelo foi treinado: tudo está em arquivos Markdown.
+
+## Especialização e motivo
+
+Escolhi análise de vulnerabilidades porque é a base do trabalho em segurança e porque ensina o raciocínio de risco, não só "qual comando rodar". [ESCREVA AQUI, COM SUAS PALAVRAS, POR QUE VOCÊ ESCOLHEU ISSO]
+
+## Arquivos criados ou alterados
+
+| Arquivo | O que é |
+|---|---|
+| `skills/vulnerability-analysis/SKILL.md` | Roteiro que o agente segue (contexto, falha, exploração conceitual, risco, correção, validação) |
+| `skills/vulnerability-analysis/README.md` | Explicação da skill para pessoas |
+| `agent/knowledge/security-basics.md` | Conceitos: vulnerabilidade, ameaça, risco, tríade CIA e boas práticas |
+| `agent/persona.md` (alterado) | Seção "Modo segurança" |
+| `AGENTS.md` e `README.md` (alterados) | Linha da skill na tabela de skills |
+| `lab/app.py` e `lab/app_corrigido.py` | App de laboratório com SQL Injection e a versão corrigida |
+
+## Como rodar
+
+1. Instale o Hermes: https://hermes-agent.nousresearch.com/docs
+2. `git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git`
+3. `cd NOME-DO-REPOSITORIO` (o terminal precisa estar na pasta do projeto)
+4. Rode `hermes` e converse. Exemplo: "Analisa o lab/app.py como especialista em AppSec."
+
+## Melhoria escolhida
+
+Formato fixo de saída: toda análise termina com o bloco "Resumo da análise" (vulnerabilidade, local, MITRE ATT&CK, impacto, probabilidade, severidade, correção, como validar), o que permite comparar casos.
